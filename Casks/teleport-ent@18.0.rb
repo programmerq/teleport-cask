@@ -1,7 +1,7 @@
 cask "teleport-ent@18.0" do
   module Utils
     def self.version
-      return "18.11.16"
+      return "18.11.18"
     end
     def self.getsha
       require 'net/http'
